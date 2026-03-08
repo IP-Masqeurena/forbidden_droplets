@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1054801674269",
+    "project_id": "forbidden-droplets",
+    "storage_bucket": "forbidden-droplets.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1054801674269:android:b4687f2764479edd0506f4",
+        "android_client_info": {
+          "package_name": "com.example.forbidden_droplets"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAytZzBUqt0dlFBDGSEPojdVfMEmkU6hP4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
